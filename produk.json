@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "nama": "Telur Asin Rebus",
+        "harga": 5000,
+        "stok": 50,
+        "gambar": "https://images.unsplash.com/photo-1598965675045-45c5e72c7d05?w=500",
+        "deskripsi": "Masir, berminyak, dan gurihnya pas."
+    },
+    {
+        "id": 2,
+        "nama": "Telur Asin Bakar",
+        "harga": 6000,
+        "stok": 0,
+        "gambar": "https://images.unsplash.com/photo-1612132331213-d448440d9d82?w=500",
+        "deskripsi": "Aroma asap khas, lebih awet dan legit."
+    }
+]
